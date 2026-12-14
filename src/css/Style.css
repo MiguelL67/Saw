@@ -1,0 +1,1118 @@
+.welcome-page {
+  background: #111;
+}
+
+.welcome-panel {
+  width: min(520px, calc(100% - 40px));
+  box-sizing: border-box;
+  padding: 32px;
+  border: 2px solid white;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.82);
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.welcome-panel h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 8vw, 4rem);
+}
+
+.welcome-panel p {
+  margin: 0 0 24px;
+}
+
+.start-button {
+  display: inline-block;
+  box-sizing: border-box;
+  min-width: 140px;
+  padding: 12px 18px;
+  border: 2px solid white;
+  border-radius: 6px;
+  background: white;
+  color: #111;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.start-button:hover,
+.start-button:focus-visible {
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: black;
+}
+
+.background-layer {
+  position: relative;
+  width: min(100vw, 177.777vh);
+  height: min(56.25vw, 100vh);
+  aspect-ratio: 16 / 9;
+  background-image: url(../../assets/img/Explosif.jpeg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.image-trigger {
+  width: 150px;
+  height: 100px;
+  border: 3px solid white;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  font: 700 1.1rem sans-serif;
+  cursor: pointer;
+}
+
+.timer {
+  position: absolute;
+  top: 56.2%;
+  left: 50%;
+  transform: translate(
+    -50%,
+    -50%
+  ); /* https://www.w3schools.com/cssref/css_pr_translate.php */
+  width: clamp(
+    42px,
+    7%,
+    100px
+  ); /* https://www.w3schools.com/cssref/func_clamp.php */
+  box-sizing: border-box;
+  padding: 4px;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.timer img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.timer:hover,
+.timer:focus-visible {
+  border-color: white;
+}
+
+.image-trigger:hover,
+.image-trigger:focus-visible {
+  background: rgba(255, 255, 255, 0.85);
+  color: black;
+}
+
+.fils-toggle,
+.number-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.dialog-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.image-dialog {
+  display: none;
+  position: fixed;
+  z-index: 11;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(520px, 80vw);
+  padding: 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #111;
+}
+
+.image-dialog img {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.number-menu {
+  display: grid;
+  grid-template-columns: repeat(5, 44px);
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.number-menu label,
+.number-menu a {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border: 2px solid white;
+  border-radius: 6px;
+  background: #222;
+  color: white;
+  font: 700 1.1rem sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.code-page {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: black;
+}
+
+.code-background {
+  position: relative;
+  width: min(100vw, 179.1667vh);
+  height: min(55.8139vw, 100vh);
+  aspect-ratio: 1376 / 768;
+  background-image: url("../../assets/img/code.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.numpad-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.numpad-trigger {
+  position: absolute;
+  left: 47.708%;
+  top: 57.13%;
+  width: 4.427%;
+  height: 5.648%;
+  box-sizing: border-box;
+  border: 2px solid transparent;
+  border-radius: 3px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.numpad-trigger img {
+  position: absolute;
+  left: -1077.65%;
+  top: -1050.47%;
+  width: 2258.82%;
+  height: auto;
+  max-width: none;
+  pointer-events: none;
+}
+
+.numpad-trigger:hover,
+.numpad-trigger:focus-visible {
+  border-color: white;
+}
+
+.numpad-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.numpad-dialog {
+  display: none;
+  position: fixed;
+  z-index: 11;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(520px, 80vw);
+  padding: 16px;
+  border-radius: 8px;
+  background: #111;
+}
+
+.numpad-panel {
+  position: relative;
+  width: 100%;
+}
+
+.numpad-panel > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.numpad-display {
+  position: absolute;
+  left: 35.5%;
+  top: 18.5%;
+  width: 29.2%;
+  height: 7.2%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /*https://www.w3schools.com/cssref/css3_pr_justify-content.php */
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 0 4%;
+  color: #1a1a18;
+  border: 0;
+  background: transparent;
+  font: 700 clamp(12px, 3vw, 34px) monospace;
+  text-align: right;
+  outline: none;
+}
+
+.numpad-display {
+  z-index: 8;
+}
+
+.numpad-display span {
+  flex: 1;
+  text-align: center;
+}
+
+.numpad-display span::after {
+  content: "";
+}
+
+.digit-stage {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.digit-stage legend {
+  display: none;
+}
+
+.digit-stage:not(.stage-1) {
+  display: none;
+}
+
+.digit-choice {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.final-numpad-panel:has(.stage-1 input:checked) .stage-1 {
+  display: none;
+}
+.final-numpad-panel:has(.stage-1 input:checked) .stage-2 {
+  display: block;
+}
+.final-numpad-panel:has(.stage-2 input:checked) .stage-2 {
+  display: none;
+}
+.final-numpad-panel:has(.stage-2 input:checked) .stage-3 {
+  display: block;
+}
+.final-numpad-panel:has(.stage-3 input:checked) .stage-3 {
+  display: none;
+}
+.final-numpad-panel:has(.stage-3 input:checked) .stage-4 {
+  display: block;
+}
+.final-numpad-panel:has(.stage-4 input:checked) .stage-4 {
+  display: none;
+}
+.final-numpad-panel:has(.stage-4 input:checked) .stage-5 {
+  display: block;
+}
+.final-numpad-panel:has(.stage-5 input:checked) .stage-5 {
+  display: none;
+}
+.final-numpad-panel:has(.stage-5 input:checked) .stage-6 {
+  display: block;
+}
+.final-numpad-panel:has(.stage-6 input:checked) .stage-6 {
+  display: none;
+}
+.final-numpad-panel:has(.stage-6 input:checked) .stage-7 {
+  display: block;
+}
+.final-numpad-panel:has(.stage-7 input:checked) .stage-7 {
+  display: none;
+}
+.final-numpad-panel:has(.stage-7 input:checked) .stage-8 {
+  display: block;
+}
+
+.final-numpad-panel:has(#d1-0:checked) .digit-1::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d1-1:checked) .digit-1::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d1-2:checked) .digit-1::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d1-3:checked) .digit-1::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d1-4:checked) .digit-1::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d1-5:checked) .digit-1::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d1-6:checked) .digit-1::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d1-7:checked) .digit-1::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d1-8:checked) .digit-1::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d1-9:checked) .digit-1::after {
+  content: "9";
+}
+.final-numpad-panel:has(#d2-0:checked) .digit-2::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d2-1:checked) .digit-2::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d2-2:checked) .digit-2::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d2-3:checked) .digit-2::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d2-4:checked) .digit-2::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d2-5:checked) .digit-2::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d2-6:checked) .digit-2::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d2-7:checked) .digit-2::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d2-8:checked) .digit-2::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d2-9:checked) .digit-2::after {
+  content: "9";
+}
+.final-numpad-panel:has(#d3-0:checked) .digit-3::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d3-1:checked) .digit-3::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d3-2:checked) .digit-3::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d3-3:checked) .digit-3::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d3-4:checked) .digit-3::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d3-5:checked) .digit-3::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d3-6:checked) .digit-3::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d3-7:checked) .digit-3::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d3-8:checked) .digit-3::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d3-9:checked) .digit-3::after {
+  content: "9";
+}
+.final-numpad-panel:has(#d4-0:checked) .digit-4::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d4-1:checked) .digit-4::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d4-2:checked) .digit-4::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d4-3:checked) .digit-4::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d4-4:checked) .digit-4::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d4-5:checked) .digit-4::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d4-6:checked) .digit-4::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d4-7:checked) .digit-4::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d4-8:checked) .digit-4::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d4-9:checked) .digit-4::after {
+  content: "9";
+}
+.final-numpad-panel:has(#d5-0:checked) .digit-5::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d5-1:checked) .digit-5::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d5-2:checked) .digit-5::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d5-3:checked) .digit-5::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d5-4:checked) .digit-5::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d5-5:checked) .digit-5::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d5-6:checked) .digit-5::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d5-7:checked) .digit-5::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d5-8:checked) .digit-5::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d5-9:checked) .digit-5::after {
+  content: "9";
+}
+.final-numpad-panel:has(#d6-0:checked) .digit-6::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d6-1:checked) .digit-6::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d6-2:checked) .digit-6::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d6-3:checked) .digit-6::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d6-4:checked) .digit-6::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d6-5:checked) .digit-6::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d6-6:checked) .digit-6::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d6-7:checked) .digit-6::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d6-8:checked) .digit-6::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d6-9:checked) .digit-6::after {
+  content: "9";
+}
+.final-numpad-panel:has(#d7-0:checked) .digit-7::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d7-1:checked) .digit-7::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d7-2:checked) .digit-7::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d7-3:checked) .digit-7::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d7-4:checked) .digit-7::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d7-5:checked) .digit-7::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d7-6:checked) .digit-7::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d7-7:checked) .digit-7::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d7-8:checked) .digit-7::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d7-9:checked) .digit-7::after {
+  content: "9";
+}
+.final-numpad-panel:has(#d8-0:checked) .digit-8::after {
+  content: "0";
+}
+.final-numpad-panel:has(#d8-1:checked) .digit-8::after {
+  content: "1";
+}
+.final-numpad-panel:has(#d8-2:checked) .digit-8::after {
+  content: "2";
+}
+.final-numpad-panel:has(#d8-3:checked) .digit-8::after {
+  content: "3";
+}
+.final-numpad-panel:has(#d8-4:checked) .digit-8::after {
+  content: "4";
+}
+.final-numpad-panel:has(#d8-5:checked) .digit-8::after {
+  content: "5";
+}
+.final-numpad-panel:has(#d8-6:checked) .digit-8::after {
+  content: "6";
+}
+.final-numpad-panel:has(#d8-7:checked) .digit-8::after {
+  content: "7";
+}
+.final-numpad-panel:has(#d8-8:checked) .digit-8::after {
+  content: "8";
+}
+.final-numpad-panel:has(#d8-9:checked) .digit-8::after {
+  content: "9";
+}
+
+.final-numpad-panel:has(#d1-0:checked):has(#d2-5:checked):has(
+    #d3-1:checked
+  ):has(#d4-0:checked):has(#d5-2:checked):has(#d6-0:checked):has(
+    #d7-0:checked
+  ):has(#d8-7:checked)
+  .success-enter {
+  display: block;
+}
+
+.success-enter {
+  display: none;
+}
+
+.final-numpad-panel:has(#d1-0:checked):has(#d2-5:checked):has(
+    #d3-1:checked
+  ):has(#d4-0:checked):has(#d5-2:checked):has(#d6-0:checked):has(
+    #d7-0:checked
+  ):has(#d8-7:checked)
+  .success-enter {
+  display: block;
+}
+
+.numpad-key {
+  position: absolute;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: transparent;
+  cursor: pointer;
+}
+
+.numpad-key:active {
+  border-color: white;
+}
+
+.ouvert-page {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: black;
+}
+
+.ouvert-frame {
+  position: relative;
+  width: min(100vw, 179.2119vh);
+  height: min(55.7998vw, 100vh);
+  aspect-ratio: 1319 / 736;
+  background-image: url("../../assets/img/ouvert.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.key-link {
+  position: absolute;
+  z-index: 2;
+  left: 45%;
+  top: 18%;
+  width: 15%;
+  height: 17%;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+}
+
+.key-link:hover,
+.key-link:focus-visible {
+  border-color: white;
+  outline: none;
+}
+
+.porte-page {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: black;
+}
+
+.uv-toggle,
+.levier-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.porte-frame {
+  position: relative;
+  width: min(100vw, 177.7778vh);
+  height: min(56.25vw, 100vh);
+  aspect-ratio: 16 / 9;
+  background-image: url("../../assets/img/porte.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.light-trigger {
+  position: absolute;
+  z-index: 2;
+  left: 62.7%;
+  top: 19.8%;
+  width: 1.2%;
+  height: 2.3%;
+  box-sizing: border-box;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.light-trigger img {
+  position: absolute;
+  left: -1290%;
+  top: -850%;
+  width: 3600%;
+  max-width: none;
+  height: auto;
+  pointer-events: none;
+}
+
+.light-trigger:hover,
+.light-trigger:focus-visible {
+  border-color: white;
+}
+
+.uv-toggle:checked ~ .porte-frame {
+  background-image: url("../../assets/img/uv.jpeg");
+}
+
+.lever-trigger {
+  position: absolute;
+  z-index: 4;
+  left: 86%;
+  top: 35%;
+  width: 9%;
+  height: 24%;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.lever-trigger:hover,
+.lever-trigger:focus-visible {
+  border-color: white;
+  outline: none;
+}
+
+.levier-image {
+  display: none;
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain;
+  background: black;
+}
+
+.levier-final-link {
+  display: none;
+  position: fixed;
+  z-index: 22;
+  left: 53%;
+  top: 30%;
+  width: 5%;
+  height: 16%;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+}
+
+.levier-final-link:hover,
+.levier-final-link:focus-visible {
+  border-color: white;
+  outline: none;
+}
+
+.levier-close {
+  display: none;
+  position: fixed;
+  z-index: 21;
+  top: 18px;
+  right: 22px;
+  color: white;
+  font: 700 2.2rem/1 sans-serif;
+  cursor: pointer;
+}
+
+.levier-toggle:checked ~ .porte-frame .levier-image,
+.levier-toggle:checked ~ .porte-frame .levier-close,
+.levier-toggle:checked ~ .porte-frame .levier-final-link {
+  display: block;
+}
+
+.final-page {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: black;
+}
+
+.final-frame {
+  position: relative;
+  width: min(100vw, 177.7778vh);
+  height: min(56.25vw, 100vh);
+  background-image: url("../../assets/img/fin.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.free-page {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: black;
+}
+
+.free-page::before {
+  content: "";
+  grid-area: 1 / 1;
+  z-index: 1;
+  width: min(100vw, 177.7778vh);
+  height: min(56.25vw, 100vh);
+  background-image: url("../../assets/img/free.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.free-message {
+  position: fixed;
+  z-index: 999;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: calc(100% - 40px);
+  box-sizing: border-box;
+  padding: 18px 28px;
+  border: 3px solid white;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.92);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.75);
+  color: white;
+  font: 700 clamp(1.25rem, 4vw, 2.5rem) sans-serif;
+  text-shadow: 0 2px 8px black;
+  text-align: center;
+}
+
+.final-numpad-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.final-numpad-trigger {
+  position: absolute;
+  z-index: 3;
+  left: 45.2%;
+  top: 48%;
+  width: 9.8%;
+  height: 13.5%;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.final-numpad-trigger:hover,
+.final-numpad-trigger:focus-visible {
+  border-color: white;
+  outline: none;
+}
+
+.final-numpad-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.final-numpad-dialog {
+  display: none;
+  position: fixed;
+  z-index: 11;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(520px, 80vw);
+  padding: 16px;
+  border-radius: 8px;
+  background: #111;
+}
+
+.final-numpad-dialog img {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.final-numpad-toggle:checked ~ .final-numpad-backdrop,
+.final-numpad-toggle:checked ~ .final-numpad-dialog {
+  display: block;
+}
+
+.final-numpad-close {
+  position: absolute;
+  z-index: 12;
+  top: 8px;
+  right: 12px;
+  color: white;
+  font: 700 1.8rem/1 sans-serif;
+  cursor: pointer;
+}
+
+.memory-test-label {
+  position: fixed;
+  z-index: 2;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 5px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  font: 700 0.9rem sans-serif;
+  text-align: center;
+}
+
+.cube-frame {
+  position: relative;
+  width: min(100vw, 179.1667vh);
+  height: min(55.8139vw, 100vh);
+  aspect-ratio: 1376 / 768;
+  background-image: url("../../assets/img/cube.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+.cube-frame:has(.cube-number-six:hover) {
+  background-image: none;
+}
+
+.cube-number-six {
+  position: absolute;
+  z-index: 4;
+  left: 55.5%;
+  top: 41.5%;
+  width: 3.5%;
+  height: 10%;
+  display: block;
+  border: 3px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.cube-number-six:hover,
+.cube-number-six:focus-visible {
+  border-color: #ffe6a6;
+  box-shadow:
+    0 0 0 2px rgba(0, 0, 0, 0.9),
+    0 0 12px 3px rgba(255, 230, 166, 0.95);
+}
+
+.cube-hover-image {
+  display: none;
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cube-number-six:hover ~ .cube-hover-image,
+.cube-number-six:focus-visible ~ .cube-hover-image {
+  display: block;
+}
+
+.numpad-key {
+  text-decoration: none;
+}
+
+.numpad-key:hover,
+.numpad-key:focus-visible {
+  border-color: white;
+  outline: none;
+}
+
+.key-1,
+.key-4,
+.key-7,
+.key-clear {
+  left: 37.65%;
+  width: 8.7%;
+}
+.key-2,
+.key-5,
+.key-8,
+.key-0 {
+  left: 46.1%;
+  width: 8.7%;
+}
+.key-3,
+.key-6,
+.key-9,
+.key-enter {
+  left: 54.55%;
+  width: 8.7%;
+}
+.key-1,
+.key-2,
+.key-3 {
+  top: 33%;
+  height: 10.5%;
+}
+.key-4,
+.key-5,
+.key-6 {
+  top: 47.5%;
+  height: 10.5%;
+}
+.key-7,
+.key-8,
+.key-9 {
+  top: 62%;
+  height: 10.5%;
+}
+.key-clear,
+.key-0,
+.key-enter {
+  top: 76.1%;
+  height: 10.5%;
+}
+
+.numpad-toggle:checked ~ .numpad-backdrop,
+.numpad-toggle:checked ~ .numpad-dialog {
+  display: block;
+}
+
+.numpad-close {
+  position: absolute;
+  z-index: 12;
+  top: 8px;
+  right: 12px;
+  color: white;
+  font: 700 1.8rem/1 sans-serif;
+  cursor: pointer;
+}
+
+.number-box {
+  display: none;
+  min-height: 52px;
+  margin-top: 12px;
+  padding: 12px;
+  border: 2px solid white;
+  border-radius: 6px;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.number-box strong,
+.number-box span {
+  display: block;
+}
+
+.number-box-1 {
+  background: #8c1d18;
+}
+.number-box-2 {
+  background: #1f5b75;
+}
+.number-box-3 {
+  background: #4e6b2f;
+}
+.number-box-4 {
+  background: #725125;
+}
+.number-box-5 {
+  background: #5b3b73;
+}
+
+#number2:checked ~ .image-dialog .error-box,
+#number3:checked ~ .image-dialog .error-box,
+#number4:checked ~ .image-dialog .error-box,
+#number5:checked ~ .image-dialog .error-box {
+  display: block;
+  background: #9b1c1c;
+}
+
+.fils-toggle:checked ~ .dialog-backdrop,
+.fils-toggle:checked ~ .image-dialog {
+  display: block;
+}
+
+.dialog-close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+  color: white;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}

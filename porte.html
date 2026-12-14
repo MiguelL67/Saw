@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/css/Style.css" />
+    <title>Porte</title>
+  </head>
+  <body class="porte-page">
+    <input class="uv-toggle" type="checkbox" id="uvToggle" />
+    <input class="levier-toggle" type="checkbox" id="levierToggle" />
+
+    <main class="porte-frame">
+      <label class="light-trigger" for="uvToggle"></label>
+      <label
+        class="lever-trigger"
+        for="levierToggle"
+        aria-label="Lever la poignée"
+      ></label>
+      <img class="levier-image" src="./assets/img/levier.jpeg" alt="Levier" />
+      <a
+        class="levier-final-link"
+        href="./final.html"
+        aria-label="Actionner le levier"
+      ></a>
+      <label
+        class="levier-close"
+        for="levierToggle"
+        aria-label="Retourner à la porte"
+        >&times;</label
+      >
+    </main>
+  </body>
+</html>

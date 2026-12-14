@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/css/Style.css" />
+    <title>Décadence</title>
+  </head>
+  <body>
+    <input class="fils-toggle" type="checkbox" id="filsToggle" />
+    <input
+      class="number-toggle"
+      type="radio"
+      name="number-choice"
+      id="number1"
+    />
+    <input
+      class="number-toggle"
+      type="radio"
+      name="number-choice"
+      id="number2"
+    />
+    <input
+      class="number-toggle"
+      type="radio"
+      name="number-choice"
+      id="number3"
+    />
+    <input
+      class="number-toggle"
+      type="radio"
+      name="number-choice"
+      id="number4"
+    />
+    <input
+      class="number-toggle"
+      type="radio"
+      name="number-choice"
+      id="number5"
+    />
+
+    <main class="background-layer">
+      <label class="timer" for="filsToggle">
+        <img src="./assets/img/timer-bombe.png" alt="Minuteur de bombe" />
+      </label>
+    </main>
+
+    <label class="dialog-backdrop" for="filsToggle"></label>
+    <section class="image-dialog" aria-label="Image des fils">
+      <label class="dialog-close" for="filsToggle" aria-label="Fermer l'image"
+        >&times;</label
+      >
+      <img src="./assets/img/Fils.jpeg" alt="Fils" />
+
+      <nav class="number-menu" aria-label="Choisir un numéro">
+        <a href="./code.html">1</a>
+        <label for="number2">2</label>
+        <label for="number3">3</label>
+        <label for="number4">4</label>
+        <label for="number5">5</label>
+      </nav>
+
+      <div class="number-box error-box">
+        <strong>Erreur</strong><span>Mauvais numéro. Réessayez.</span>
+      </div>
+    </section>
+  </body>
+</html>

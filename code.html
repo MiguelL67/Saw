@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/css/Style.css" />
+    <title>Code</title>
+  </head>
+  <body class="code-page">
+    <input class="numpad-toggle" type="checkbox" id="numpadToggle" />
+
+    <main class="code-background">
+      <label class="numpad-trigger" for="numpadToggle">
+        <img src="./assets/img/numpad.png" alt="Panneau numérique" />
+      </label>
+    </main>
+
+    <label class="numpad-backdrop" for="numpadToggle"></label>
+    <section class="numpad-dialog" aria-label="Panneau numérique">
+      <label class="numpad-close" for="numpadToggle" aria-label="Fermer l'image"
+        >&times;</label
+      >
+
+      <form
+        class="numpad-panel final-numpad-panel"
+        action="./cube.html"
+        method="get"
+      >
+        <img src="./assets/img/numpad.jpeg" alt="Panneau numérique" />
+
+        <div class="numpad-display" aria-label="Code à huit chiffres">
+          <span class="digit-1"></span><span class="digit-2"></span
+          ><span class="digit-3"></span><span class="digit-4"></span>
+          <span class="digit-5"></span><span class="digit-6"></span
+          ><span class="digit-7"></span><span class="digit-8"></span>
+        </div>
+
+        <fieldset class="digit-stage stage-1">
+          <legend>Chiffre 1</legend>
+          <label class="numpad-key key-1" for="d1-1">1</label
+          ><input
+            class="digit-choice"
+            id="d1-1"
+            type="radio"
+            name="d1"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d1-2">2</label
+          ><input
+            class="digit-choice"
+            id="d1-2"
+            type="radio"
+            name="d1"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d1-3">3</label
+          ><input
+            class="digit-choice"
+            id="d1-3"
+            type="radio"
+            name="d1"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d1-4">4</label
+          ><input
+            class="digit-choice"
+            id="d1-4"
+            type="radio"
+            name="d1"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d1-5">5</label
+          ><input
+            class="digit-choice"
+            id="d1-5"
+            type="radio"
+            name="d1"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d1-6">6</label
+          ><input
+            class="digit-choice"
+            id="d1-6"
+            type="radio"
+            name="d1"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d1-7">7</label
+          ><input
+            class="digit-choice"
+            id="d1-7"
+            type="radio"
+            name="d1"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d1-8">8</label
+          ><input
+            class="digit-choice"
+            id="d1-8"
+            type="radio"
+            name="d1"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d1-9">9</label
+          ><input
+            class="digit-choice"
+            id="d1-9"
+            type="radio"
+            name="d1"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d1-0">0</label
+          ><input
+            class="digit-choice"
+            id="d1-0"
+            type="radio"
+            name="d1"
+            value="0"
+          />
+        </fieldset>
+
+        <fieldset class="digit-stage stage-2">
+          <legend>Chiffre 2</legend>
+          <label class="numpad-key key-1" for="d2-1">1</label
+          ><input
+            class="digit-choice"
+            id="d2-1"
+            type="radio"
+            name="d2"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d2-2">2</label
+          ><input
+            class="digit-choice"
+            id="d2-2"
+            type="radio"
+            name="d2"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d2-3">3</label
+          ><input
+            class="digit-choice"
+            id="d2-3"
+            type="radio"
+            name="d2"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d2-4">4</label
+          ><input
+            class="digit-choice"
+            id="d2-4"
+            type="radio"
+            name="d2"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d2-5">5</label
+          ><input
+            class="digit-choice"
+            id="d2-5"
+            type="radio"
+            name="d2"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d2-6">6</label
+          ><input
+            class="digit-choice"
+            id="d2-6"
+            type="radio"
+            name="d2"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d2-7">7</label
+          ><input
+            class="digit-choice"
+            id="d2-7"
+            type="radio"
+            name="d2"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d2-8">8</label
+          ><input
+            class="digit-choice"
+            id="d2-8"
+            type="radio"
+            name="d2"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d2-9">9</label
+          ><input
+            class="digit-choice"
+            id="d2-9"
+            type="radio"
+            name="d2"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d2-0">0</label
+          ><input
+            class="digit-choice"
+            id="d2-0"
+            type="radio"
+            name="d2"
+            value="0"
+          />
+        </fieldset>
+
+        <fieldset class="digit-stage stage-3">
+          <legend>Chiffre 3</legend>
+          <label class="numpad-key key-1" for="d3-1">1</label
+          ><input
+            class="digit-choice"
+            id="d3-1"
+            type="radio"
+            name="d3"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d3-2">2</label
+          ><input
+            class="digit-choice"
+            id="d3-2"
+            type="radio"
+            name="d3"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d3-3">3</label
+          ><input
+            class="digit-choice"
+            id="d3-3"
+            type="radio"
+            name="d3"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d3-4">4</label
+          ><input
+            class="digit-choice"
+            id="d3-4"
+            type="radio"
+            name="d3"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d3-5">5</label
+          ><input
+            class="digit-choice"
+            id="d3-5"
+            type="radio"
+            name="d3"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d3-6">6</label
+          ><input
+            class="digit-choice"
+            id="d3-6"
+            type="radio"
+            name="d3"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d3-7">7</label
+          ><input
+            class="digit-choice"
+            id="d3-7"
+            type="radio"
+            name="d3"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d3-8">8</label
+          ><input
+            class="digit-choice"
+            id="d3-8"
+            type="radio"
+            name="d3"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d3-9">9</label
+          ><input
+            class="digit-choice"
+            id="d3-9"
+            type="radio"
+            name="d3"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d3-0">0</label
+          ><input
+            class="digit-choice"
+            id="d3-0"
+            type="radio"
+            name="d3"
+            value="0"
+          />
+        </fieldset>
+
+        <fieldset class="digit-stage stage-4">
+          <legend>Chiffre 4</legend>
+          <label class="numpad-key key-1" for="d4-1">1</label
+          ><input
+            class="digit-choice"
+            id="d4-1"
+            type="radio"
+            name="d4"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d4-2">2</label
+          ><input
+            class="digit-choice"
+            id="d4-2"
+            type="radio"
+            name="d4"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d4-3">3</label
+          ><input
+            class="digit-choice"
+            id="d4-3"
+            type="radio"
+            name="d4"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d4-4">4</label
+          ><input
+            class="digit-choice"
+            id="d4-4"
+            type="radio"
+            name="d4"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d4-5">5</label
+          ><input
+            class="digit-choice"
+            id="d4-5"
+            type="radio"
+            name="d4"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d4-6">6</label
+          ><input
+            class="digit-choice"
+            id="d4-6"
+            type="radio"
+            name="d4"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d4-7">7</label
+          ><input
+            class="digit-choice"
+            id="d4-7"
+            type="radio"
+            name="d4"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d4-8">8</label
+          ><input
+            class="digit-choice"
+            id="d4-8"
+            type="radio"
+            name="d4"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d4-9">9</label
+          ><input
+            class="digit-choice"
+            id="d4-9"
+            type="radio"
+            name="d4"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d4-0">0</label
+          ><input
+            class="digit-choice"
+            id="d4-0"
+            type="radio"
+            name="d4"
+            value="0"
+          />
+        </fieldset>
+
+        <fieldset class="digit-stage stage-5">
+          <legend>Chiffre 5</legend>
+          <label class="numpad-key key-1" for="d5-1">1</label
+          ><input
+            class="digit-choice"
+            id="d5-1"
+            type="radio"
+            name="d5"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d5-2">2</label
+          ><input
+            class="digit-choice"
+            id="d5-2"
+            type="radio"
+            name="d5"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d5-3">3</label
+          ><input
+            class="digit-choice"
+            id="d5-3"
+            type="radio"
+            name="d5"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d5-4">4</label
+          ><input
+            class="digit-choice"
+            id="d5-4"
+            type="radio"
+            name="d5"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d5-5">5</label
+          ><input
+            class="digit-choice"
+            id="d5-5"
+            type="radio"
+            name="d5"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d5-6">6</label
+          ><input
+            class="digit-choice"
+            id="d5-6"
+            type="radio"
+            name="d5"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d5-7">7</label
+          ><input
+            class="digit-choice"
+            id="d5-7"
+            type="radio"
+            name="d5"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d5-8">8</label
+          ><input
+            class="digit-choice"
+            id="d5-8"
+            type="radio"
+            name="d5"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d5-9">9</label
+          ><input
+            class="digit-choice"
+            id="d5-9"
+            type="radio"
+            name="d5"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d5-0">0</label
+          ><input
+            class="digit-choice"
+            id="d5-0"
+            type="radio"
+            name="d5"
+            value="0"
+          />
+        </fieldset>
+
+        <fieldset class="digit-stage stage-6">
+          <legend>Chiffre 6</legend>
+          <label class="numpad-key key-1" for="d6-1">1</label
+          ><input
+            class="digit-choice"
+            id="d6-1"
+            type="radio"
+            name="d6"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d6-2">2</label
+          ><input
+            class="digit-choice"
+            id="d6-2"
+            type="radio"
+            name="d6"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d6-3">3</label
+          ><input
+            class="digit-choice"
+            id="d6-3"
+            type="radio"
+            name="d6"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d6-4">4</label
+          ><input
+            class="digit-choice"
+            id="d6-4"
+            type="radio"
+            name="d6"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d6-5">5</label
+          ><input
+            class="digit-choice"
+            id="d6-5"
+            type="radio"
+            name="d6"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d6-6">6</label
+          ><input
+            class="digit-choice"
+            id="d6-6"
+            type="radio"
+            name="d6"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d6-7">7</label
+          ><input
+            class="digit-choice"
+            id="d6-7"
+            type="radio"
+            name="d6"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d6-8">8</label
+          ><input
+            class="digit-choice"
+            id="d6-8"
+            type="radio"
+            name="d6"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d6-9">9</label
+          ><input
+            class="digit-choice"
+            id="d6-9"
+            type="radio"
+            name="d6"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d6-0">0</label
+          ><input
+            class="digit-choice"
+            id="d6-0"
+            type="radio"
+            name="d6"
+            value="0"
+          />
+        </fieldset>
+
+        <fieldset class="digit-stage stage-7">
+          <legend>Chiffre 7</legend>
+          <label class="numpad-key key-1" for="d7-1">1</label
+          ><input
+            class="digit-choice"
+            id="d7-1"
+            type="radio"
+            name="d7"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d7-2">2</label
+          ><input
+            class="digit-choice"
+            id="d7-2"
+            type="radio"
+            name="d7"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d7-3">3</label
+          ><input
+            class="digit-choice"
+            id="d7-3"
+            type="radio"
+            name="d7"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d7-4">4</label
+          ><input
+            class="digit-choice"
+            id="d7-4"
+            type="radio"
+            name="d7"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d7-5">5</label
+          ><input
+            class="digit-choice"
+            id="d7-5"
+            type="radio"
+            name="d7"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d7-6">6</label
+          ><input
+            class="digit-choice"
+            id="d7-6"
+            type="radio"
+            name="d7"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d7-7">7</label
+          ><input
+            class="digit-choice"
+            id="d7-7"
+            type="radio"
+            name="d7"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d7-8">8</label
+          ><input
+            class="digit-choice"
+            id="d7-8"
+            type="radio"
+            name="d7"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d7-9">9</label
+          ><input
+            class="digit-choice"
+            id="d7-9"
+            type="radio"
+            name="d7"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d7-0">0</label
+          ><input
+            class="digit-choice"
+            id="d7-0"
+            type="radio"
+            name="d7"
+            value="0"
+          />
+        </fieldset>
+
+        <fieldset class="digit-stage stage-8">
+          <legend>Chiffre 8</legend>
+          <label class="numpad-key key-1" for="d8-1">1</label
+          ><input
+            class="digit-choice"
+            id="d8-1"
+            type="radio"
+            name="d8"
+            value="1"
+          />
+          <label class="numpad-key key-2" for="d8-2">2</label
+          ><input
+            class="digit-choice"
+            id="d8-2"
+            type="radio"
+            name="d8"
+            value="2"
+          />
+          <label class="numpad-key key-3" for="d8-3">3</label
+          ><input
+            class="digit-choice"
+            id="d8-3"
+            type="radio"
+            name="d8"
+            value="3"
+          />
+          <label class="numpad-key key-4" for="d8-4">4</label
+          ><input
+            class="digit-choice"
+            id="d8-4"
+            type="radio"
+            name="d8"
+            value="4"
+          />
+          <label class="numpad-key key-5" for="d8-5">5</label
+          ><input
+            class="digit-choice"
+            id="d8-5"
+            type="radio"
+            name="d8"
+            value="5"
+          />
+          <label class="numpad-key key-6" for="d8-6">6</label
+          ><input
+            class="digit-choice"
+            id="d8-6"
+            type="radio"
+            name="d8"
+            value="6"
+          />
+          <label class="numpad-key key-7" for="d8-7">7</label
+          ><input
+            class="digit-choice"
+            id="d8-7"
+            type="radio"
+            name="d8"
+            value="7"
+          />
+          <label class="numpad-key key-8" for="d8-8">8</label
+          ><input
+            class="digit-choice"
+            id="d8-8"
+            type="radio"
+            name="d8"
+            value="8"
+          />
+          <label class="numpad-key key-9" for="d8-9">9</label
+          ><input
+            class="digit-choice"
+            id="d8-9"
+            type="radio"
+            name="d8"
+            value="9"
+          />
+          <label class="numpad-key key-0" for="d8-0">0</label
+          ><input
+            class="digit-choice"
+            id="d8-0"
+            type="radio"
+            name="d8"
+            value="0"
+          />
+        </fieldset>
+
+        <button class="numpad-key key-clear" type="reset" aria-label="Effacer">
+          Effacer
+        </button>
+        <button
+          class="numpad-key key-enter success-enter"
+          type="submit"
+          aria-label="Entrer"
+        >
+          Entrer
+        </button>
+      </form>
+    </section>
+  </body>
+</html>
